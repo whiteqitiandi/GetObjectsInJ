@@ -1,0 +1,29 @@
+# .NET build outputs
+**/bin/
+**/obj/
+
+# Visual Studio and per-user settings
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Test and coverage outputs
+TestResults/
+coverage/
+coverage.*
+
+# Temporary files and logs
+*.log
+*.tmp
+*.temp
+~$*
+
+# Local Codex/agent workspace data
+.agents/
+.codex/
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
